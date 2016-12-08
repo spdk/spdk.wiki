@@ -1,1 +1,1 @@
-* [Release 16.12](https://github.com/spdk/spdk/wiki/Release-16.12)
+* [Release 16.12](https://github.com/spdk/spdk/wiki/Release-16.12) - Planned for December, 2016
