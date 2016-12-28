@@ -1,1 +1,2 @@
 * [Release 16.12](https://github.com/spdk/spdk/wiki/Release-16.12) - Planned for December, 2016
+* [Release 17.03](https://github.com/spdk/spdk/wiki/Release-17.03) - Planned for March, 2017
