@@ -1,3 +1,3 @@
 # SPDK Wiki
 
-[SPDK Release Planning](https://github.com/spdk/spdk/wiki/Release-Planning)
+[SPDK Roadmap](https://github.com/spdk/spdk/wiki/Roadmap)
