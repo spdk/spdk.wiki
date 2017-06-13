@@ -3,7 +3,7 @@
  * nvme-cli support
  * Vhost blk target
  * Full stack hotplug: Removal support (iSCSI, NVMe-oF and vhost)
- * Blob as bdev
+ * Logical volumes
  * VTune Integration
  * Blobstore and vhost-scsi bug fixes
 
