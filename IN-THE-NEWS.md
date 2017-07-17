@@ -1,5 +1,5 @@
-July 12 2007 
-Intel unveils new Intel Xeon scalable processors<http://www.digitimes.com/newregister/join.asp?view=Article&DATEPUBLISH=2017/07/12&PAGES=PR&SEQ=200>
+# July 12 2007 
+Intel unveils new Intel Xeon scalable processors <http://www.digitimes.com/newregister/join.asp?view=Article&DATEPUBLISH=2017/07/12&PAGES=PR&SEQ=200>
 Intel has launched its new Intel Xeon scalable processors, providing ... with Intel Optane SSDs and Storage Performance Development Kit (SPDK), ...
  
 
