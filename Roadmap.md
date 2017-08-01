@@ -1,5 +1,7 @@
 # Version 17.10 (planned for October 2017)
 
+ * Logical volumes
+
 # Version 17.07 (July 2017)
 
 https://github.com/spdk/spdk/releases/tag/v17.07
@@ -7,7 +9,6 @@ https://github.com/spdk/spdk/releases/tag/v17.07
  * nvme-cli support
  * Vhost blk target
  * Full stack hotplug: Removal support (iSCSI, NVMe-oF and vhost)
- * Logical volumes
  * VTune Integration
  * Blobstore and vhost-scsi bug fixes
 
