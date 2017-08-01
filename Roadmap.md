@@ -2,6 +2,8 @@
 
 # Version 17.07 (July 2017)
 
+https://github.com/spdk/spdk/releases/tag/v17.07
+
  * nvme-cli support
  * Vhost blk target
  * Full stack hotplug: Removal support (iSCSI, NVMe-oF and vhost)
@@ -11,12 +13,16 @@
 
 # Version 17.03 (March 2017)
 
+https://github.com/spdk/spdk/releases/tag/v17.03
+
  * Vhost-scsi target
  * BlobStore
  * BlobFS
  * RocksDB integration
 
 # Version 16.12 (December 2016)
+
+https://github.com/spdk/spdk/releases/tag/v16.12
 
  * PCIe and NVMe Hotplug Support
  * NVMe-oF initator
