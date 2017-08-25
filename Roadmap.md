@@ -1,6 +1,7 @@
 # Version 17.10 (planned for October 2017)
 
- * Logical volumes
+ * [Logical Volumes](https://trello.com/b/oTWZdkL8/logical-volumes)
+
 
 # Version 17.07 (July 2017)
 
