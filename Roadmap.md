@@ -4,7 +4,7 @@
  * [Virtio scsi initatior](https://trello.com/b/Ym1jCdrR/vhost-initiator)
  * [NVML bdev for libpmemblk](https://trello.com/c/HGr8UEtA)
  * [JSON-based Configuration](https://trello.com/c/U97MLUCJ)
- * [[Blobstore Cli](https://trello.com/c/0E3ADk7R)
+ * [Blobstore Cli](https://trello.com/c/0E3ADk7R)
  * [QoS in Bdev](https://trello.com/b/domGQvZc/qos-in-bdev)
  * NVMe-oF support for Linux Kernel SoftRoCE
 
