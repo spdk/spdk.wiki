@@ -6,7 +6,7 @@
  * [JSON-based Configuration](https://trello.com/c/U97MLUCJ)
  * [Blobstore Cli](https://trello.com/c/0E3ADk7R)
  * [QoS in Bdev](https://trello.com/b/domGQvZc/qos-in-bdev)
- * NVMe-oF support for Linux Kernel SoftRoCE
+
 
 # Version 17.07 (July 2017)
 
