@@ -1,12 +1,14 @@
+# Version 18.01 (planned for January 2018)
+
+ * [JSON-based Configuration](https://trello.com/c/U97MLUCJ)
+ * [QoS in Bdev](https://trello.com/b/domGQvZc/qos-in-bdev)
+
 # Version 17.10 (planned for October 2017)
 
  * [Logical Volumes](https://trello.com/b/oTWZdkL8/logical-volumes)
  * [Virtio scsi initatior](https://trello.com/b/Ym1jCdrR/vhost-initiator)
  * [NVML bdev for libpmemblk](https://trello.com/c/HGr8UEtA)
- * [JSON-based Configuration](https://trello.com/c/U97MLUCJ)
  * [Blobstore Cli](https://trello.com/c/0E3ADk7R)
- * [QoS in Bdev](https://trello.com/b/domGQvZc/qos-in-bdev)
-
 
 # Version 17.07 (July 2017)
 
