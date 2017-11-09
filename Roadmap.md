@@ -3,7 +3,7 @@
  * [JSON-based Configuration](https://trello.com/c/U97MLUCJ)
  * [QoS in Bdev](https://trello.com/b/domGQvZc/qos-in-bdev)
 
-# Version 17.10 (planned for October 2017)
+# Version 17.10 (October 2017)
 
  * [Logical Volumes](https://trello.com/b/oTWZdkL8/logical-volumes)
  * [Virtio scsi initatior](https://trello.com/b/Ym1jCdrR/vhost-initiator)
