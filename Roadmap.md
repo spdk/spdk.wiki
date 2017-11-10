@@ -5,6 +5,8 @@
 
 # Version 17.10 (October 2017)
 
+https://github.com/spdk/spdk/releases/tag/v17.10
+
  * [Logical Volumes](https://trello.com/b/oTWZdkL8/logical-volumes)
  * [Virtio scsi initatior](https://trello.com/b/Ym1jCdrR/vhost-initiator)
  * [NVML bdev for libpmemblk](https://trello.com/c/HGr8UEtA)
